@@ -1,0 +1,566 @@
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\appsettings.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.staticwebassets.runtime.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.staticwebassets.endpoints.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.exe
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.deps.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.runtimeconfig.json
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\CinemaMvc.pdb
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\CinemaMvc\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.AssemblyReference.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.AssemblyInfoInputs.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.AssemblyInfo.cs
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.RazorAssemblyInfo.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.RazorAssemblyInfo.cs
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\scopedcss\bundle\CinemaMvc.styles.css
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\scopedcss\projectbundle\CinemaMvc.bundle.scp.css
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\mzr3k3tfk5-{0}-b9sayid5wm-b9sayid5wm.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\w8qiw6eq4m-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\uik3taunkn-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\xeoffreej3-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\v3wpi9dz71-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\55puu7x0gw-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\m2k1dv7lfd-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\5zvh4woahx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\yo24nvzjt4-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\6mrqwkfbos-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\7lyeoopsnc-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ail0h9zcbo-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\f9oj5s6eg1-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\wctuwlzm8g-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\t3cwn2eipb-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ik67l1jbcj-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\4jk960dn7q-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\0hu0jbvdat-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\2zn8c9yq76-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\smf97eadxo-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\dya36ks3mv-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\xllq8htflv-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\jqgc9302q2-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\8vp5k3dnqj-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\g96ue8z9uw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\y3j8wymqox-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\lv74bbkzrm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ims7s75ctm-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\dnzmh2sgaa-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\pmr466wdjv-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\pk3iz91h1t-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\2hgxts0n4u-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\yvv61zy4ac-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\osevl8ow3d-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\yddjl0lzk7-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\bfp611r9jo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ts4hjqbm5z-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\rjjgesd80e-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\qdjfvhq4bl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\j3t2s3ylib-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ztmzaidpql-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\n2hllxqnbs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\fuw1nr2hty-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\5f51kcdgii-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\0brfwsblsb-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\2jc44icak8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\tr97etxukt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\jzkm0g0fqo-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\15rpr9w2ri-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\u2ihm65np5-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\o28m6594yq-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\dhvi4zw5kd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\vev5iancc5-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\u7shze0vfk-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\gjc0wlmw9e-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\gk465uzlr4-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\uogu78orx8-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\lt3u18xot5-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\03fogizng6-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\wbwd04bhoa-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\scqacyrg2o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\upwz2awggh-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\ojjhw3tct2-{0}-8dyi5zxr81-8dyi5zxr81.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\compressed\80aiz79no1-{0}-8dyi5zxr81-8dyi5zxr81.gz
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.Up2Date
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.dll
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\refint\CinemaMvc.dll
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.pdb
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\CinemaMvc.genruntimeconfig.cache
+C:\Users\Lenovo\CinemaMvc\obj\Debug\net10.0\ref\CinemaMvc.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.AssemblyReference.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.AssemblyInfoInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.AssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.RazorAssemblyInfo.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.RazorAssemblyInfo.cs
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\refint\CinemaMvc.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.pdb
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.Build.Locator.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Microsoft.IO.Redist.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\Newtonsoft.Json.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Buffers.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Collections.Immutable.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.CommandLine.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Memory.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Numerics.Vectors.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\System.Threading.Tasks.Extensions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\cs\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\de\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\es\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\fr\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\it\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ja\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ko\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\pl\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\pt-BR\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\ru\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\tr\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\zh-Hans\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-net472\zh-Hant\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.Build.Locator.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll.config
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\Newtonsoft.Json.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\System.Collections.Immutable.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\System.CommandLine.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\cs\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\de\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\es\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\fr\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\it\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ja\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ko\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\pl\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\pt-BR\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\ru\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\tr\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\zh-Hans\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\BuildHost-netcore\zh-Hant\System.CommandLine.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.staticwebassets.endpoints.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\appsettings.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.staticwebassets.runtime.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.deps.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.runtimeconfig.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.pdb
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Tasks.Core.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Build.Utilities.Core.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.NET.StringTools.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Formats.Nrbf.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Reflection.MetadataLoadContext.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Resources.Extensions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Security.Permissions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\runtimes\win\lib\net9.0\System.Windows.Extensions.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\scopedcss\bundle\CinemaMvc.styles.css
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\scopedcss\projectbundle\CinemaMvc.bundle.scp.css
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\w8qiw6eq4m-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\uik3taunkn-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\xeoffreej3-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\v3wpi9dz71-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\55puu7x0gw-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\m2k1dv7lfd-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\5zvh4woahx-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\yo24nvzjt4-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\6mrqwkfbos-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\7lyeoopsnc-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ail0h9zcbo-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\f9oj5s6eg1-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\wctuwlzm8g-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\t3cwn2eipb-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ik67l1jbcj-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\4jk960dn7q-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\0hu0jbvdat-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\2zn8c9yq76-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\smf97eadxo-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\dya36ks3mv-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\xllq8htflv-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\jqgc9302q2-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\8vp5k3dnqj-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\g96ue8z9uw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\y3j8wymqox-{0}-06098lyss8-06098lyss8.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\lv74bbkzrm-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ims7s75ctm-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\dnzmh2sgaa-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\pmr466wdjv-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\pk3iz91h1t-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\2hgxts0n4u-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\yvv61zy4ac-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\osevl8ow3d-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\yddjl0lzk7-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\bfp611r9jo-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ts4hjqbm5z-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\rjjgesd80e-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\qdjfvhq4bl-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\j3t2s3ylib-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ztmzaidpql-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\n2hllxqnbs-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\fuw1nr2hty-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\5f51kcdgii-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\0brfwsblsb-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\2jc44icak8-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\tr97etxukt-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\jzkm0g0fqo-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\15rpr9w2ri-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\u2ihm65np5-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\o28m6594yq-{0}-83jwlth58m-83jwlth58m.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\dhvi4zw5kd-{0}-mrlpezrjn3-mrlpezrjn3.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\vev5iancc5-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\u7shze0vfk-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\gjc0wlmw9e-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\gk465uzlr4-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\uogu78orx8-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\lt3u18xot5-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\03fogizng6-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\wbwd04bhoa-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\scqacyrg2o-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\upwz2awggh-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\ojjhw3tct2-{0}-8dyi5zxr81-8dyi5zxr81.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\80aiz79no1-{0}-8dyi5zxr81-8dyi5zxr81.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.csproj.Up2Date
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.genruntimeconfig.cache
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\ref\CinemaMvc.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\compressed\mzr3k3tfk5-{0}-asxjnk09bo-asxjnk09bo.gz
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\DnsClient.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\MongoDB.Bson.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\MongoDB.Driver.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\SharpCompress.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Snappier.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ZstdSharp.dll
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\NuGet.Config
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.exe
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Data\Seed\genres.json

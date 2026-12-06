@@ -1,0 +1,120 @@
+﻿
+@{
+    ViewData["Title"] = "Home";
+}
+
+<style>
+    .dashboard-title {
+        color: #5b3a91;
+        font-weight: 800;
+    }
+
+    .dashboard-subtitle {
+        color: #777;
+    }
+
+    .dashboard-card {
+        border: none;
+        border-radius: 15px;
+        transition: transform 0.2s, box-shadow 0.2s;
+        height: 100%;
+    }
+
+    .dashboard-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    }
+
+    .dashboard-card h4 {
+        font-weight: 700;
+        color: #333;
+    }
+
+    .dashboard-card p {
+        color: #777;
+        min-height: 45px;
+    }
+
+    .btn-purple {
+        background-color: #6f42c1;
+        color: white;
+        border: none;
+        border-radius: 8px;
+        padding: 9px 20px;
+    }
+
+    .btn-purple:hover {
+        background-color: #59339d;
+        color: white;
+    }
+</style>
+
+<div class="container mt-5">
+
+    <div class="text-center mb-5">
+        <h1 class="dashboard-title">Cinema Management</h1>
+        <p class="dashboard-subtitle fs-5">
+            Welcome to your Cinema Management System
+        </p>
+        <hr class="w-25 mx-auto" />
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card dashboard-card shadow-sm">
+                <div class="card-body text-center p-4">
+                    <h4>Movies</h4>
+                    <p>Manage your movie collection and availability.</p>
+                    <a asp-controller="Movie" asp-action="Index"
+                       class="btn btn-purple">View Movies</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card shadow-sm">
+                <div class="card-body text-center p-4">
+                    <h4>Customers</h4>
+                    <p>Manage customer information and accounts.</p>
+                    <a asp-controller="Customer" asp-action="Index"
+                       class="btn btn-purple">View Customers</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card shadow-sm">
+                <div class="card-body text-center p-4">
+                    <h4>Reviews</h4>
+                    <p>Discover ratings, comments and customer opinions.</p>
+                    <a asp-controller="Review" asp-action="Index"
+                       class="btn btn-purple">View Reviews</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card shadow-sm">
+                <div class="card-body text-center p-4">
+                    <h4>Rentals</h4>
+                    <p>Track and manage all movie rentals.</p>
+                    <a asp-controller="Rental" asp-action="Index"
+                       class="btn btn-purple">View Rentals</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card shadow-sm">
+                <div class="card-body text-center p-4">
+                    <h4>Genres</h4>
+                    <p>Organize movies by their categories.</p>
+                    <a asp-controller="Genre" asp-action="Index"
+                       class="btn btn-purple">View Genres</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

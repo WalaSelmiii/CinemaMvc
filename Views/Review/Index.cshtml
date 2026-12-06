@@ -1,0 +1,69 @@
+
+@model IEnumerable<CinemaMvc.Models.Review>
+
+@{
+    ViewData["Title"] = "Reviews";
+}
+
+<h1>Reviews</h1>
+
+@if (ViewBag.MongoError != null)
+{
+    <div class="alert alert-danger" role="alert">
+        <strong>MongoDB is unavailable.</strong>
+        <span>@ViewBag.MongoError</span>
+        Configure a valid <code>MongoDb:ConnectionString</code> and
+        <code>MongoDb:DatabaseName</code> using user secrets.
+    </div>
+}
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Create New</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Movie</th>
+            <th>Rating</th>
+            <th>Comment</th>
+            <th>Tags</th>
+            <th>Created At</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @(ViewBag.Movies.ContainsKey(item.MovieId)
+                        ? ViewBag.Movies[item.MovieId]
+                        : "Unknown Movie")
+                </td>
+
+                <td>@item.Rating / 5</td>
+
+                <td>@item.Comment</td>
+
+                <td>@string.Join(", ", item.Tags)</td>
+
+                <td>@item.CreatedAt.ToShortDateString()</td>
+
+                <td>
+                    <form asp-action="Delete"
+                          asp-route-id="@item.Id.ToString()"
+                          method="post"
+                          onsubmit="return confirm('Are you sure you want to delete this review?');">
+
+                        <button type="submit" class="btn btn-danger btn-sm">
+                            Delete
+                        </button>
+
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

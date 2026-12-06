@@ -1,0 +1,96 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+body {
+    background-color: #f8f7fc;
+}
+
+.btn-purple {
+    background-color: #8064d8;
+    color: white;
+    border-radius: 8px;
+    padding: 10px 18px;
+    border: none;
+}
+
+.btn-purple:hover {
+    background-color: #684bc0;
+    color: white;
+}
+
+.card {
+    border-radius: 15px !important;
+}
+
+.table thead th {
+    color: #777;
+    font-size: 14px;
+    border-bottom: 1px solid #eee;
+}
+
+.table tbody td {
+    padding: 16px 10px;
+}
+
+.table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+
+
+.customer-form-card {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.form-control {
+    border: 1px solid #e5e1ef;
+    border-radius: 8px;
+    padding: 11px 13px;
+}
+
+.form-control:focus {
+    border-color: #8064d8;
+    box-shadow: 0 0 0 3px rgba(128, 100, 216, 0.12);
+}
+
+.form-label {
+    color: #343044;
+}
+
+.btn-light {
+    border: 1px solid #e5e1ef;
+    border-radius: 8px;
+    padding: 10px 18px;
+}

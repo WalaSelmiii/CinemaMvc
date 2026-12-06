@@ -1,0 +1,97 @@
+
+@model CinemaMvc.Models.Review
+
+@{
+    ViewData["Title"] = "Create Review";
+}
+
+<h1>Create Review</h1>
+
+<h4>Review</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" method="post">
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="MovieId" class="control-label">Movie</label>
+
+                <select asp-for="MovieId"
+                        class="form-control"
+                        asp-items="ViewBag.MoviesList">
+
+                    <option value="">-- Select a movie --</option>
+                </select>
+
+                <span asp-validation-for="MovieId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <label asp-for="Rating" class="control-label">Rating (1-5)</label>
+
+                <input asp-for="Rating"
+                       type="number"
+                       min="1"
+                       max="5"
+                       class="form-control" />
+
+                <span asp-validation-for="Rating" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <label asp-for="Comment" class="control-label">Comment</label>
+
+                <textarea asp-for="Comment"
+                          class="form-control"
+                          rows="3"></textarea>
+
+                <span asp-validation-for="Comment" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <label class="control-label">Tags</label>
+
+                <input name="tagsText"
+                       class="form-control"
+                       placeholder="Fantasy, Adventure, Funny" />
+
+                <small class="text-muted">
+                    Separate tags with commas.
+                </small>
+            </div>
+            <div class="form-group mt-3">
+    <label asp-for="Language" class="control-label">
+        Language
+    </label>
+
+    <input asp-for="Language" class="form-control"
+           placeholder="French, English..." />
+</div>
+
+<div class="form-group mt-3">
+    <div class="form-check">
+        <input asp-for="Spoiler" class="form-check-input" />
+        <label asp-for="Spoiler" class="form-check-label">
+            This review contains spoilers
+        </label>
+    </div>
+</div>
+
+            <div class="form-group mt-3">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+
+        </form>
+    </div>
+</div>
+
+<div class="mt-2">
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
