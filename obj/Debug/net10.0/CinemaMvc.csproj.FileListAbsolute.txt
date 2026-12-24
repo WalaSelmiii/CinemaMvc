@@ -564,3 +564,4 @@ C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\ZstdSharp.d
 C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\NuGet.Config
 C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\CinemaMvc.exe
 C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\bin\Debug\net10.0\Data\Seed\genres.json
+C:\Users\Lenovo\OneDrive\Desktop\tp .NET\CinemaMvc\obj\Debug\net10.0\CinemaMvc.sourcelink.json

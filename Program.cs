@@ -1,6 +1,7 @@
 using CinemaMvc.Data;
 using Microsoft.EntityFrameworkCore;
 using CinemaMvc.Services;
+using CinemaMvc.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -19,7 +20,9 @@ builder.Services.AddDbContext<RentalDbContext>(options =>
  builder.Configuration.GetConnectionString("RentalConnection")));
 
 var app = builder.Build();
-
+builder.Services.AddScoped(typeof(IGenericRepository<,>), typeof(GenericRepository<,>));
+builder.Services.AddScoped<IMovieRepository, MovieRepository>();
+builder.Services.AddScoped<IReviewRepository, ReviewRepository>();
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {
