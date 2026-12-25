@@ -10,6 +10,11 @@ builder.Services.AddControllersWithViews();
 builder.Services.AddScoped<RentalService>();
 builder.Services.AddScoped<ReviewService>();
 builder.Services.AddSingleton<MongoDbContext>();
+builder.Services.AddScoped(typeof(IGenericRepository<,>), typeof(GenericRepository<,>));
+builder.Services.AddScoped<IMovieRepository, MovieRepository>();
+builder.Services.AddScoped<IReviewRepository, ReviewRepository>();
+builder.Services.AddScoped<IMovieService, MovieService>();
+builder.Services.AddScoped<IRentalService, RentalService>();
 
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
  options.UseSqlServer(
@@ -20,9 +25,7 @@ builder.Services.AddDbContext<RentalDbContext>(options =>
  builder.Configuration.GetConnectionString("RentalConnection")));
 
 var app = builder.Build();
-builder.Services.AddScoped(typeof(IGenericRepository<,>), typeof(GenericRepository<,>));
-builder.Services.AddScoped<IMovieRepository, MovieRepository>();
-builder.Services.AddScoped<IReviewRepository, ReviewRepository>();
+
 // Configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
 {

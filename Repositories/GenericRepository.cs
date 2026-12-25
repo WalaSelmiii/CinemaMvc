@@ -23,4 +23,5 @@ public class GenericRepository<T, TContext> : IGenericRepository<T, TContext>
     public void Update(T entity) => _set.Update(entity);
     public void Remove(T entity) => _set.Remove(entity);
     public Task SaveChangesAsync() => _context.SaveChangesAsync();
+    public IQueryable<T> Query() => _set;
 }

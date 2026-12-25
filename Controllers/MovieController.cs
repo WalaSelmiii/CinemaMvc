@@ -212,5 +212,40 @@ public async Task<IActionResult> Rent(int movieId, int customerId)
                 .ToListAsync();
             ViewBag.Genres = new SelectList(genres, "Id", "Name", selectedId);
         }
+        public async Task<IActionResult> Disponibles(
+        [FromServices] IMovieService service, int genreId = 1, int page = 1)
+        {   
+            var movies = await service.GetAvailableByGenreAsync(genreId, page, 2);
+            return Json(movies.Select(m => m.Name));
+        }
+        public async Task<IActionResult> Tries([FromServices] IMovieService service)
+        {   
+    var movies = await service.GetOrderedAsync();
+    return Json(movies.Select(m => new { m.Name, Genre = m.Genre!.Name }));
+        }
+
+    public async Task<IActionResult> ParGenreId(
+    [FromServices] IMovieService service, int genreId = 1)
+    {
+    var movies = await service.GetByGenreIdAsync(genreId);
+    return Json(movies.Select(m => m.Name));
     }
+    public async Task<IActionResult> Stats([FromServices] IMovieService service) =>
+    Json(new
+    {
+        Films = await service.GetMovieListAsync(),
+        ParGenre = await service.GetMovieCountByGenreAsync()
+    });
+    public async Task<IActionResult> Search([FromServices] IMovieService service,
+    string? keyword, int? genreId, bool onlyAvailable)
+{
+    var movies = await service.SearchAsync(keyword, genreId, onlyAvailable);
+    return Json(movies.Select(m => m.Name));
+}
+
+public async Task<IActionResult> CanDelete(
+    [FromServices] IMovieService service, int genreId) =>
+    Json(await service.CanDeleteGenreAsync(genreId));
+    }
+    
 }

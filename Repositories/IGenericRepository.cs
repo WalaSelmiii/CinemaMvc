@@ -14,4 +14,6 @@ public interface IGenericRepository<T, TContext>
     void Update(T entity);
     void Remove(T entity);
     Task SaveChangesAsync();
+    IQueryable<T> Query();
+
 }

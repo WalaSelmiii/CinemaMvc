@@ -3,6 +3,7 @@ using CinemaMvc.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
+using CinemaMvc.Services;
 
 namespace CinemaMvc.Controllers
 {
@@ -149,6 +150,19 @@ public async Task<IActionResult> DeleteConfirmed(int id)
 
     return RedirectToAction(nameof(Index));
 }
+public async Task<IActionResult> Stats(
+    [FromServices] IRentalService service, int customerId = 2) =>
+    Json(new
+    {
+        Dernieres = (await service.GetLastRentalsAsync(customerId, 3))
+            .Select(r => new { r.MovieId, r.RentedAt }),
+        PlusLoues = await service.GetMostRentedMoviesAsync(3),
+        JamaisLoues = (await service.GetNeverRentedMoviesAsync()).Select(m => m.Name),
+        Moyenne = await service.GetAverageRentalsPerCustomerAsync()
+    });
+    public async Task<IActionResult> Historique(
+    [FromServices] IRentalService service, int customerId = 1) =>
+    Json(await service.GetRentalHistoryAsync(customerId));
     }
 }
 
